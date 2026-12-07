@@ -1,0 +1,198 @@
+{
+  "spec": {
+    "id": "MLP_duration_50",
+    "family": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 0.0001,
+      "solver": "adam",
+      "learning_rate_init": 0.001,
+      "batch_size": 256,
+      "max_iter": 50,
+      "early_stopping": false,
+      "random_state": 42,
+      "tol": 0.0001,
+      "n_iter_no_change": 20
+    },
+    "representation": "primary"
+  },
+  "phase": "validation",
+  "status": "complete",
+  "freeze_sha256": null,
+  "context": {
+    "source_sha256": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.11.2"
+    },
+    "python": "3.13.0"
+  },
+  "final_source_sha256": "bba3b1ca02c6c88aff93aaeb9cee5fc756adc92b271376627dec80ff4ffa4ace",
+  "training_years": [
+    2024
+  ],
+  "evaluation_year": 2025,
+  "training_rows": 20581,
+  "evaluation_rows": 25706,
+  "matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted",
+    "labels": [
+      0,
+      1
+    ]
+  },
+  "threshold": "estimator predict default",
+  "sampling": null,
+  "fit_seconds": 0.7999648340046406,
+  "training_predict_seconds": 0.011617541080340743,
+  "training": {
+    "accuracy": 0.836791215198484,
+    "failure_precision": 0.8069341781063006,
+    "failure_recall": 0.6696363370819337,
+    "failure_f1": 0.7319019873892569,
+    "confusion_matrix": [
+      [
+        4585,
+        2262
+      ],
+      [
+        1097,
+        12637
+      ]
+    ],
+    "classification_error_rate": 0.16320878480151602,
+    "missed_failures": 2262,
+    "n": 20581
+  },
+  "evaluation_predict_seconds": 0.019946916960179806,
+  "validation": {
+    "accuracy": 0.8114447988796389,
+    "failure_precision": 0.7295081967213115,
+    "failure_recall": 0.5744961138189962,
+    "failure_f1": 0.6427887095585526,
+    "confusion_matrix": [
+      [
+        4361,
+        3230
+      ],
+      [
+        1617,
+        16498
+      ]
+    ],
+    "classification_error_rate": 0.18855520112036106,
+    "missed_failures": 3230,
+    "n": 25706
+  },
+  "warnings": [
+    {
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (50) reached and the optimization hasn't converged yet."
+    }
+  ],
+  "convergence_warning": true,
+  "exact_estimator_parameters": {
+    "activation": "relu",
+    "alpha": 0.0001,
+    "batch_size": 256,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "early_stopping": false,
+    "epsilon": 1e-08,
+    "hidden_layer_sizes": [
+      32
+    ],
+    "learning_rate": "constant",
+    "learning_rate_init": 0.001,
+    "max_fun": 15000,
+    "max_iter": 50,
+    "momentum": 0.9,
+    "n_iter_no_change": 20,
+    "nesterovs_momentum": true,
+    "power_t": 0.5,
+    "random_state": 42,
+    "shuffle": true,
+    "solver": "adam",
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": false,
+    "warm_start": false
+  },
+  "encoded_columns": 224,
+  "encoder_category_counts": [
+    12,
+    15,
+    25,
+    160,
+    7
+  ],
+  "preprocessing_fit_rows": 20581,
+  "numeric_imputer_statistics": [
+    3321.92805,
+    30.0,
+    6.0,
+    17.0,
+    21.455405092592592
+  ],
+  "n_iter_": 50,
+  "loss_curve_": [
+    0.6337765081353123,
+    0.5108842203304943,
+    0.47807410097374337,
+    0.46225374907614925,
+    0.4539720559578759,
+    0.44899770338464523,
+    0.4454048661298079,
+    0.4429278932231433,
+    0.44016543406399083,
+    0.4378875247085265,
+    0.43560520888913823,
+    0.43370855555248056,
+    0.43163435154456553,
+    0.42962739800942645,
+    0.42762229799292023,
+    0.42581991438908157,
+    0.42371849083872826,
+    0.42171077929259776,
+    0.420165122362,
+    0.41831273183909595,
+    0.4163316065966508,
+    0.41478572394033025,
+    0.41288951151533676,
+    0.41155622469794706,
+    0.40960032317885153,
+    0.40802800577576337,
+    0.40628973122860756,
+    0.40476043968235575,
+    0.40341217992246936,
+    0.4015485707935851,
+    0.40051180133181646,
+    0.39885891752730673,
+    0.3976796606722467,
+    0.3964159256708572,
+    0.3950023951408956,
+    0.39354066001816945,
+    0.3921863595555478,
+    0.3905390826886953,
+    0.3891059583340402,
+    0.3883995298361072,
+    0.38691122081660206,
+    0.3856551480366387,
+    0.38497634418793614,
+    0.3831244185051593,
+    0.3821886610487901,
+    0.3809039223888087,
+    0.37996596193070536,
+    0.3787290118938313,
+    0.3777579838068789,
+    0.37649520483599086
+  ],
+  "loss_": 0.37649520483599086
+}

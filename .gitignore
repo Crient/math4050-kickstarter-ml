@@ -10,3 +10,8 @@ raw_snapshots/
 .env
 .env.*
 *.pem
+
+# Local recovery and generated review/handoff duplicates (preserved on disk).
+/archive/
+/reviews/
+*.zip

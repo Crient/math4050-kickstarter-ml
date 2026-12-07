@@ -1,0 +1,200 @@
+[
+  {
+    "family": "LinearSVC",
+    "params": {
+      "C": 1,
+      "dual": false,
+      "max_iter": 10000,
+      "random_state": 42
+    },
+    "primary_id": "LinearSVC_02",
+    "log_id": "LinearSVC_44",
+    "primary_validation": {
+      "accuracy": 0.8053372753442776,
+      "failure_precision": 0.7397590361445783,
+      "failure_recall": 0.5257541825846397,
+      "failure_f1": 0.6146619436316033,
+      "confusion_matrix": [
+        [
+          3991,
+          3600
+        ],
+        [
+          1404,
+          16711
+        ]
+      ],
+      "classification_error_rate": 0.19466272465572243,
+      "missed_failures": 3600,
+      "n": 25706
+    },
+    "log_validation": {
+      "accuracy": 0.8281724111102466,
+      "failure_precision": 0.7676222596964587,
+      "failure_recall": 0.5996574891318667,
+      "failure_f1": 0.6733229790695955,
+      "confusion_matrix": [
+        [
+          4552,
+          3039
+        ],
+        [
+          1378,
+          16737
+        ]
+      ],
+      "classification_error_rate": 0.17182758888975336,
+      "missed_failures": 3039,
+      "n": 25706
+    }
+  },
+  {
+    "family": "RBF_SVC",
+    "params": {
+      "C": 1,
+      "gamma": "scale",
+      "probability": false,
+      "cache_size": 512
+    },
+    "primary_id": "RBF_SVC_05",
+    "log_id": "RBF_SVC_45",
+    "primary_validation": {
+      "accuracy": 0.8056484867346145,
+      "failure_precision": 0.7482303424526497,
+      "failure_recall": 0.5152153866420761,
+      "failure_f1": 0.610235606178811,
+      "confusion_matrix": [
+        [
+          3911,
+          3680
+        ],
+        [
+          1316,
+          16799
+        ]
+      ],
+      "classification_error_rate": 0.19435151326538547,
+      "missed_failures": 3680,
+      "n": 25706
+    },
+    "log_validation": {
+      "accuracy": 0.8311678207422392,
+      "failure_precision": 0.7944213004890418,
+      "failure_recall": 0.5777894875510473,
+      "failure_f1": 0.6690054911531421,
+      "confusion_matrix": [
+        [
+          4386,
+          3205
+        ],
+        [
+          1135,
+          16980
+        ]
+      ],
+      "classification_error_rate": 0.16883217925776084,
+      "missed_failures": 3205,
+      "n": 25706
+    }
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "algorithm": "brute",
+      "n_jobs": 2
+    },
+    "primary_id": "KNN_40",
+    "log_id": "KNN_46",
+    "primary_validation": {
+      "accuracy": 0.7698591768458726,
+      "failure_precision": 0.659858751670166,
+      "failure_recall": 0.45540771966802795,
+      "failure_f1": 0.5388932190179268,
+      "confusion_matrix": [
+        [
+          3457,
+          4134
+        ],
+        [
+          1782,
+          16333
+        ]
+      ],
+      "classification_error_rate": 0.23014082315412743,
+      "missed_failures": 4134,
+      "n": 25706
+    },
+    "log_validation": {
+      "accuracy": 0.7965455535672605,
+      "failure_precision": 0.7264530980241704,
+      "failure_recall": 0.4988802529311026,
+      "failure_f1": 0.591533895657607,
+      "confusion_matrix": [
+        [
+          3787,
+          3804
+        ],
+        [
+          1426,
+          16689
+        ]
+      ],
+      "classification_error_rate": 0.20345444643273947,
+      "missed_failures": 3804,
+      "n": 25706
+    }
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 15,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "algorithm": "brute",
+      "n_jobs": 2
+    },
+    "primary_id": "KNN_41",
+    "log_id": "KNN_47",
+    "primary_validation": {
+      "accuracy": 0.7783007858087606,
+      "failure_precision": 0.7102222222222222,
+      "failure_recall": 0.4210248979054143,
+      "failure_f1": 0.5286576792655694,
+      "confusion_matrix": [
+        [
+          3196,
+          4395
+        ],
+        [
+          1304,
+          16811
+        ]
+      ],
+      "classification_error_rate": 0.2216992141912394,
+      "missed_failures": 4395,
+      "n": 25706
+    },
+    "log_validation": {
+      "accuracy": 0.8077491636193884,
+      "failure_precision": 0.7884992376388587,
+      "failure_recall": 0.4768805164010012,
+      "failure_f1": 0.5943194877688392,
+      "confusion_matrix": [
+        [
+          3620,
+          3971
+        ],
+        [
+          971,
+          17144
+        ]
+      ],
+      "classification_error_rate": 0.19225083638061158,
+      "missed_failures": 3971,
+      "n": 25706
+    }
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "spec": {
+    "id": "LinearSVC_01",
+    "family": "LinearSVC",
+    "params": {
+      "C": 0.1,
+      "dual": false,
+      "max_iter": 10000,
+      "random_state": 42
+    },
+    "representation": "primary"
+  },
+  "context": {
+    "source_sha256": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.11.2"
+    },
+    "python": "3.13.0"
+  },
+  "status": "complete",
+  "training_years": [
+    2024
+  ],
+  "validation_years": [
+    2025
+  ],
+  "training_rows": 20581,
+  "validation_rows": 25706,
+  "sampling": null,
+  "fit_includes_preprocessing": true,
+  "classification_threshold": "estimator predict default; no calibration or threshold tuning",
+  "seed": 42,
+  "matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted",
+    "class_order": [
+      0,
+      1
+    ]
+  },
+  "dense_memory_estimate": {
+    "train_float64_bytes": 36881152,
+    "validation_float64_bytes": 46065152,
+    "allowance_for_four_copies_bytes": 331785216,
+    "note": "Full-cohort 224-column representation; under 320 MiB for four copies. PCA is centered full SVD; no TruncatedSVD."
+  },
+  "fit_seconds": 0.046595083083957434,
+  "train_predict_seconds": 0.0072869169525802135,
+  "training": {
+    "accuracy": 0.7866478791118021,
+    "failure_precision": 0.7347992351816444,
+    "failure_recall": 0.5612677084854681,
+    "failure_f1": 0.6364163285584168,
+    "confusion_matrix": [
+      [
+        3843,
+        3004
+      ],
+      [
+        1387,
+        12347
+      ]
+    ],
+    "classification_error_rate": 0.21335212088819788,
+    "missed_failures": 3004,
+    "n": 20581
+  },
+  "validation_predict_seconds": 0.008385000051930547,
+  "validation": {
+    "accuracy": 0.805142768225317,
+    "failure_precision": 0.740052063964299,
+    "failure_recall": 0.5243050981425372,
+    "failure_f1": 0.6137713007942016,
+    "confusion_matrix": [
+      [
+        3980,
+        3611
+      ],
+      [
+        1398,
+        16717
+      ]
+    ],
+    "classification_error_rate": 0.19485723177468295,
+    "missed_failures": 3611,
+    "n": 25706
+  },
+  "warnings": [],
+  "encoded_columns": 224,
+  "estimator_parameters": {
+    "C": 0.1,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "loss": "squared_hinge",
+    "max_iter": 10000,
+    "multi_class": "ovr",
+    "penalty": "l2",
+    "random_state": 42,
+    "tol": 0.0001,
+    "verbose": 0
+  },
+  "preprocessing_parameters": {
+    "numeric": [
+      "funding_goal_usd",
+      "duration_days",
+      "title_word_count",
+      "blurb_word_count",
+      "project_age_at_launch_days"
+    ],
+    "categorical": [
+      "launch_month",
+      "main_category",
+      "country",
+      "subcategory",
+      "launch_weekday"
+    ],
+    "imputation": "training median",
+    "scaling": "training StandardScaler",
+    "one_hot": "training categories; unknown ignore",
+    "representation": "primary"
+  },
+  "n_iter_": 6,
+  "convergence_warning": false
+}

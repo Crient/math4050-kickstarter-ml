@@ -1,0 +1,127 @@
+{
+  "spec": {
+    "id": "KNN_42",
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 31,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "algorithm": "brute",
+      "n_jobs": 2
+    },
+    "representation": "primary"
+  },
+  "context": {
+    "source_sha256": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.11.2"
+    },
+    "python": "3.13.0"
+  },
+  "status": "complete",
+  "training_years": [
+    2024
+  ],
+  "validation_years": [
+    2025
+  ],
+  "training_rows": 20581,
+  "validation_rows": 25706,
+  "sampling": null,
+  "fit_includes_preprocessing": true,
+  "classification_threshold": "estimator predict default; no calibration or threshold tuning",
+  "seed": null,
+  "matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted",
+    "class_order": [
+      0,
+      1
+    ]
+  },
+  "dense_memory_estimate": {
+    "train_float64_bytes": 36881152,
+    "validation_float64_bytes": 46065152,
+    "allowance_for_four_copies_bytes": 331785216,
+    "note": "Full-cohort 224-column representation; under 320 MiB for four copies. PCA is centered full SVD; no TruncatedSVD."
+  },
+  "fit_seconds": 0.018886208068579435,
+  "train_predict_seconds": 3.5604048329405487,
+  "training": {
+    "accuracy": 0.769787668237695,
+    "failure_precision": 0.7670296277538617,
+    "failure_recall": 0.4423835256316635,
+    "failure_f1": 0.5611337532419415,
+    "confusion_matrix": [
+      [
+        3029,
+        3818
+      ],
+      [
+        920,
+        12814
+      ]
+    ],
+    "classification_error_rate": 0.23021233176230504,
+    "missed_failures": 3818,
+    "n": 20581
+  },
+  "validation_predict_seconds": 4.253763207932934,
+  "validation": {
+    "accuracy": 0.7779895744184238,
+    "failure_precision": 0.7305433186490455,
+    "failure_recall": 0.3932288236069029,
+    "failure_f1": 0.5112614541406183,
+    "confusion_matrix": [
+      [
+        2985,
+        4606
+      ],
+      [
+        1101,
+        17014
+      ]
+    ],
+    "classification_error_rate": 0.22201042558157624,
+    "missed_failures": 4606,
+    "n": 25706
+  },
+  "warnings": [],
+  "encoded_columns": 224,
+  "estimator_parameters": {
+    "algorithm": "brute",
+    "leaf_size": 30,
+    "metric": "euclidean",
+    "metric_params": null,
+    "n_jobs": 2,
+    "n_neighbors": 31,
+    "p": 2,
+    "weights": "uniform"
+  },
+  "preprocessing_parameters": {
+    "numeric": [
+      "funding_goal_usd",
+      "duration_days",
+      "title_word_count",
+      "blurb_word_count",
+      "project_age_at_launch_days"
+    ],
+    "categorical": [
+      "launch_month",
+      "main_category",
+      "country",
+      "subcategory",
+      "launch_weekday"
+    ],
+    "imputation": "training median",
+    "scaling": "training StandardScaler",
+    "one_hot": "training categories; unknown ignore",
+    "representation": "primary"
+  },
+  "convergence_warning": false
+}

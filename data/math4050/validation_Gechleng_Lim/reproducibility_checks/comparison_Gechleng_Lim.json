@@ -1,0 +1,11 @@
+{
+  "same_source_and_packages": true,
+  "same_full_training_validation_metrics": {
+    "training": true,
+    "validation": true
+  },
+  "historical_discrepancy": "Only Logistic Regression C=10 differs at printed four-decimal precision; cause of historical difference cannot be established from missing old fitted objects/iteration counts. Current repeated worker metrics checked independently.",
+  "historical_F1": 0.6225,
+  "new_validation_F1": 0.6233667578243695,
+  "repeat_validation_F1": 0.6233667578243695
+}

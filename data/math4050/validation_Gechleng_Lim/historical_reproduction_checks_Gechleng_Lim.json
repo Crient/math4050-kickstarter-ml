@@ -1,0 +1,165 @@
+[
+  {
+    "historical_model": "Logistic Regression",
+    "parameter": 0.01,
+    "new_id": "LogisticRegression_21",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Logistic Regression",
+    "parameter": 0.1,
+    "new_id": "LogisticRegression_22",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Logistic Regression",
+    "parameter": 1.0,
+    "new_id": "LogisticRegression_23",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Logistic Regression",
+    "parameter": 10.0,
+    "new_id": "LogisticRegression_24",
+    "differences_at_saved_4dp": {
+      "train_accuracy": [
+        0.7898,
+        0.7897
+      ],
+      "val_accuracy": [
+        0.8069,
+        0.8071
+      ],
+      "train_failure_f1": [
+        0.6459,
+        0.6461
+      ],
+      "val_failure_f1": [
+        0.6225,
+        0.6234
+      ],
+      "val_failure_recall": [
+        0.5392,
+        0.5405
+      ],
+      "val_failure_precision": [
+        0.7363,
+        0.7362
+      ]
+    }
+  },
+  {
+    "historical_model": "Logistic Regression",
+    "parameter": 100.0,
+    "new_id": "LogisticRegression_25",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Decision Tree",
+    "parameter": 1.0,
+    "new_id": "DecisionTree_26",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Decision Tree",
+    "parameter": 2.0,
+    "new_id": "DecisionTree_27",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Decision Tree",
+    "parameter": 3.0,
+    "new_id": "DecisionTree_28",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Decision Tree",
+    "parameter": 5.0,
+    "new_id": "DecisionTree_29",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Decision Tree",
+    "parameter": 8.0,
+    "new_id": "DecisionTree_30",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Decision Tree",
+    "parameter": 12.0,
+    "new_id": "DecisionTree_31",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Decision Tree",
+    "parameter": 20.0,
+    "new_id": "DecisionTree_32",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Decision Tree",
+    "parameter": null,
+    "new_id": "DecisionTree_33",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Random Forest",
+    "parameter": 5.0,
+    "new_id": "RandomForest_34",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Random Forest",
+    "parameter": 8.0,
+    "new_id": "RandomForest_35",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Random Forest",
+    "parameter": 12.0,
+    "new_id": "RandomForest_36",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Random Forest",
+    "parameter": 20.0,
+    "new_id": "RandomForest_37",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "Random Forest",
+    "parameter": null,
+    "new_id": "RandomForest_38",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "KNN",
+    "parameter": 1.0,
+    "new_id": "KNN_39",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "KNN",
+    "parameter": 5.0,
+    "new_id": "KNN_40",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "KNN",
+    "parameter": 15.0,
+    "new_id": "KNN_41",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "KNN",
+    "parameter": 31.0,
+    "new_id": "KNN_42",
+    "differences_at_saved_4dp": {}
+  },
+  {
+    "historical_model": "KNN",
+    "parameter": 51.0,
+    "new_id": "KNN_43",
+    "differences_at_saved_4dp": {}
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "platform": "darwin",
+  "purpose": "XGBoost macOS runtime compatibility; no estimator configuration change",
+  "launcher": "code/math4050_local_runtime_Gechleng_Lim.py",
+  "library": "/Users/leng/Downloads/kickstarter-math4050-final-project/.venv/lib/python3.13/site-packages/sklearn/.dylibs/libomp.dylib",
+  "library_sha256": "7fe04d06d824817d39e4c99ec44e837fd6b5f0f75f2cc3e77a384c298f3f1709",
+  "runtime_environment": {
+    "DYLD_LIBRARY_PATH": "/Users/leng/Downloads/kickstarter-math4050-final-project/.venv/lib/python3.13/site-packages/sklearn/.dylibs"
+  },
+  "system_installation": false
+}

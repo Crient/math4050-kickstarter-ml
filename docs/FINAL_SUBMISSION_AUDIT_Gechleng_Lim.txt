@@ -1,0 +1,58 @@
+FINAL MATH4050 INTEGRATION / SUBMISSION-READINESS AUDIT — Gechleng Lim
+
+VERDICT: No scientific or document blocker found. Ready for publication approval.
+Brightspace's actual upload fields still need confirmation before submission.
+No model fitting, new prediction, tuning, feature generation, commit, push or submission.
+
+INTEGRATION AND INTEGRITY
+Approved polished ZIP: 199/199 manifest hashes verified; ZIP SHA-256 recorded in JSON.
+Recoverable checkpoint: .cache/notebook_backups/integration-20261207T173003Z/
+Final 17-page PDF copied byte-for-byte; named notebook integrated separately.
+Original computational notebook unchanged. Named notebook preserves all cell IDs,
+executable ASTs, execution counts and 88 outputs. Three obsolete status/navigation
+markdown blocks were corrected; approved academic interpretations were not rewritten.
+All existing data, frozen sources, results, figures and historical review artifacts
+are unchanged. Both CSV hashes, 17 frozen specs, 34 final matrices, derived metrics,
+and freeze chronology passed. Report tables V-VII match the actual stored records.
+All 17 PDF pages rendered and reviewed; 7 analysis and 10 scientific appendix pages.
+Appendix includes actual feature engineering, preprocessing, model fitting/search,
+metrics, freeze and benchmark code; complete source remains published separately.
+
+TESTS
+19 targeted tests passed with fitting and prediction methods blocked.
+Dependency, notebook schema/AST and diff whitespace checks passed.
+Inherited tests that fit reference models and verifier that writes metadata were
+intentionally excluded under the no-training/no-artifact-overwrite restriction.
+
+REQUIREMENTS
+Seven officially listed techniques covered, plus Gradient Boosting and XGBoost.
+Dataset citations/target definition, flexibility, over/underfitting, bias–variance
+limitations, Null Model, error rates, all matrices and meaningful interpretations
+are covered. Report, code appendix and named commented notebook are complete.
+Limitations explicitly disclose reused 2026, retrospective inputs, no CV,
+validation-selection optimism and finite non-converged MLP budgets.
+The original one-page professor PDF was located in Downloads and directly checked.
+It specifies no page limit or font. Its hash is recorded in the JSON audit; a copy
+is retained locally rather than republished. The Linear Regression equation clause
+is inapplicable because that technique was not used; Logistic Regression is explained.
+
+PUBLICATION
+README is the current final entry point. Earlier computational status prompts are
+historical evidence, not unfinished student interpretation. Generated review packets,
+recovery archives and temporary ZIPs remain local and ignored. No files were deleted.
+Exact file list: docs/PUBLICATION_FILES_Gechleng_Lim.txt
+Proposed commit: docs/PROPOSED_COMMIT_Gechleng_Lim.txt
+Manifest: PUBLICATION_MANIFEST_SHA256.json (excludes itself).
+Local main HEAD is 13040bb; live remote main is 4b104c8, one docs commit ahead.
+No Git history/index changes made. After approval, use a remote-based isolated
+checkout and overlay the reviewed publication set; preserve the current workspace.
+
+BRIGHTSPACE DELIVERABLES
+reports/MATH4050_Final_Report_Gechleng_Lim.pdf
+code/MATH4050_Kickstarter_Gechleng_Lim.ipynb
+Supporting ZIP: only if assignment fields allow/require supporting code and data.
+Keep notebook with project code/data/figures for reproducibility. PDF already
+contains the focused code appendix; no separate appendix file is needed.
+
+Remaining: user approval for Git commit/push; confirm actual Brightspace fields;
+perform submission only after explicit approval. No report-content revisions needed.

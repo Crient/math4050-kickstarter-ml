@@ -1,0 +1,19 @@
+Finalize MATH4050 report, interpreted notebook, and frozen evidence
+
+Add Gechleng Lim's final 17-page report/scientific appendix and named student
+notebook. Preserve the computational notebook, datasets, frozen configurations,
+validation evidence and reused 2026 benchmark records. Include reproducible
+supporting sources, final figures, read-only verification and audit metadata.
+Exclude local recovery archives, generated review duplicates and temporary ZIPs.
+
+Publication workflow after explicit approval:
+- Recheck remote main; audited head is 4b104c8c86a07aa439007a6ac0aca84b3731b83b.
+- Local main remains 13040bbf14823b8f3aa7ef01d0ac90b1481e1379.
+- Remote is one documentation commit ahead, touching README.md and AGENTS.md only.
+- Preserve the approved workspace checkpoint. Base the final commit on the remote
+  checkpoint and overlay the reviewed publication set in an isolated checkout,
+  keeping newer local work and the computational history intact.
+- Review the staged diff, then commit/push only when explicitly approved.
+- Do not force-push, reset, stash or overwrite this working tree.
+
+Nothing has been staged, committed, pushed or submitted by this audit.

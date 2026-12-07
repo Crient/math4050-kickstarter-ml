@@ -1,0 +1,212 @@
+{
+  "spec": {
+    "id": "frozen_06",
+    "family": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 0.0001,
+      "solver": "adam",
+      "learning_rate_init": 0.001,
+      "batch_size": 256,
+      "max_iter": 50,
+      "early_stopping": false,
+      "random_state": 42,
+      "tol": 0.0001,
+      "n_iter_no_change": 20
+    },
+    "representation": "primary"
+  },
+  "phase": "benchmark",
+  "status": "complete",
+  "freeze_sha256": "46ab62b1b6f8a650cffa1757a40fe647a858c65d8adfb0e41cbebc10474bac1d",
+  "context": {
+    "source_sha256": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.11.2"
+    },
+    "python": "3.13.0"
+  },
+  "final_source_sha256": "fd0ea8f0580e45d004b9d75c0dc51cb8f32165f103e7c6325461f222fd28161f",
+  "training_years": [
+    2024,
+    2025
+  ],
+  "evaluation_year": 2026,
+  "training_rows": 46287,
+  "evaluation_rows": 16788,
+  "matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted",
+    "labels": [
+      0,
+      1
+    ]
+  },
+  "threshold": "estimator predict default",
+  "sampling": null,
+  "fit_seconds": 1.784131292020902,
+  "training_predict_seconds": 0.022317917086184025,
+  "training": {
+    "accuracy": 0.8425691878929289,
+    "failure_precision": 0.7837923644733709,
+    "failure_recall": 0.6839589970910098,
+    "failure_f1": 0.7304804527129489,
+    "confusion_matrix": [
+      [
+        9875,
+        4563
+      ],
+      [
+        2724,
+        29125
+      ]
+    ],
+    "classification_error_rate": 0.1574308121070711,
+    "missed_failures": 4563,
+    "n": 46287
+  },
+  "evaluation_predict_seconds": 0.01642266591079533,
+  "benchmark": {
+    "accuracy": 0.841493924231594,
+    "failure_precision": 0.706066291432145,
+    "failure_recall": 0.5674792661472732,
+    "failure_f1": 0.6292322697505922,
+    "confusion_matrix": [
+      [
+        2258,
+        1721
+      ],
+      [
+        940,
+        11869
+      ]
+    ],
+    "classification_error_rate": 0.15850607576840603,
+    "missed_failures": 1721,
+    "n": 16788
+  },
+  "warnings": [
+    {
+      "category": "ConvergenceWarning",
+      "message": "Stochastic Optimizer: Maximum iterations (50) reached and the optimization hasn't converged yet."
+    }
+  ],
+  "convergence_warning": true,
+  "exact_estimator_parameters": {
+    "activation": "relu",
+    "alpha": 0.0001,
+    "batch_size": 256,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "early_stopping": false,
+    "epsilon": 1e-08,
+    "hidden_layer_sizes": [
+      32
+    ],
+    "learning_rate": "constant",
+    "learning_rate_init": 0.001,
+    "max_fun": 15000,
+    "max_iter": 50,
+    "momentum": 0.9,
+    "n_iter_no_change": 20,
+    "nesterovs_momentum": true,
+    "power_t": 0.5,
+    "random_state": 42,
+    "shuffle": true,
+    "solver": "adam",
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": false,
+    "warm_start": false
+  },
+  "encoded_columns": 224,
+  "encoder_category_counts": [
+    12,
+    15,
+    25,
+    160,
+    7
+  ],
+  "unknown_evaluation_categories": {
+    "launch_month": [],
+    "main_category": [],
+    "country": [],
+    "subcategory": [
+      "Audiobooks",
+      "STL",
+      "TTRPG",
+      "Taxidermy"
+    ],
+    "launch_weekday": []
+  },
+  "dense_float64_input_bytes": 113030400,
+  "preprocessing_fit_rows": 46287,
+  "numeric_imputer_statistics": [
+    3100.0,
+    30.0,
+    6.0,
+    17.0,
+    23.82804398148148
+  ],
+  "n_iter_": 50,
+  "loss_curve_": [
+    0.5488255546801744,
+    0.44386426074090596,
+    0.42896546038411126,
+    0.4234515894433072,
+    0.4197108525914823,
+    0.4166776824408976,
+    0.41408396632557837,
+    0.4115425543924513,
+    0.4093576707340935,
+    0.40748717777478927,
+    0.40526075054389316,
+    0.40331161825700695,
+    0.4016228589460197,
+    0.4000241614918569,
+    0.3983739548307675,
+    0.396562929628184,
+    0.39513390106929297,
+    0.3937571753493664,
+    0.3923451167080838,
+    0.3910545096799002,
+    0.3896864982920519,
+    0.3886677965015048,
+    0.38715695842167885,
+    0.3860024239929479,
+    0.384953766290819,
+    0.3837948238692377,
+    0.38276003545088433,
+    0.38150864539750057,
+    0.38048527656256925,
+    0.37971519533715337,
+    0.37842902645088167,
+    0.37757197632721956,
+    0.37653650892796353,
+    0.3754670470696305,
+    0.3748335256544164,
+    0.37379403860476995,
+    0.3729589640304653,
+    0.3721944205180269,
+    0.3713447523787815,
+    0.3705135765684488,
+    0.3697836105593317,
+    0.3688257775084096,
+    0.36830957331218434,
+    0.36765993378318684,
+    0.367047770990553,
+    0.36593253086716815,
+    0.3653086040510659,
+    0.36468024543113775,
+    0.36405936848289305,
+    0.36326969461110525
+  ],
+  "loss_": 0.36326969461110525
+}

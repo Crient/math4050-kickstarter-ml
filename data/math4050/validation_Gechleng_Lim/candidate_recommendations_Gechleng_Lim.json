@@ -1,0 +1,340 @@
+[
+  {
+    "classifier": "Null",
+    "id": "Null_20",
+    "family": "Null",
+    "parameters": {
+      "strategy": "most_frequent"
+    },
+    "components": null,
+    "validation": {
+      "accuracy": 0.704699291994087,
+      "failure_precision": 0.0,
+      "failure_recall": 0.0,
+      "failure_f1": 0.0,
+      "confusion_matrix": [
+        [
+          0,
+          7591
+        ],
+        [
+          0,
+          18115
+        ]
+      ],
+      "classification_error_rate": 0.295300708005913,
+      "missed_failures": 7591,
+      "n": 25706
+    },
+    "convergence_warning": false,
+    "status": "candidate for user review; not frozen"
+  },
+  {
+    "classifier": "LogisticRegression",
+    "id": "LogisticRegression_25",
+    "family": "LogisticRegression",
+    "parameters": {
+      "C": 100,
+      "max_iter": 1000
+    },
+    "components": null,
+    "validation": {
+      "accuracy": 0.8075546565004279,
+      "failure_precision": 0.737342908438061,
+      "failure_recall": 0.5410354367013569,
+      "failure_f1": 0.6241167084568042,
+      "confusion_matrix": [
+        [
+          4107,
+          3484
+        ],
+        [
+          1463,
+          16652
+        ]
+      ],
+      "classification_error_rate": 0.1924453434995721,
+      "missed_failures": 3484,
+      "n": 25706
+    },
+    "convergence_warning": false,
+    "status": "candidate for user review; not frozen"
+  },
+  {
+    "classifier": "DecisionTree",
+    "id": "DecisionTree_31",
+    "family": "DecisionTree",
+    "parameters": {
+      "max_depth": 12,
+      "random_state": 42
+    },
+    "components": null,
+    "validation": {
+      "accuracy": 0.7945615809538629,
+      "failure_precision": 0.70059048280653,
+      "failure_recall": 0.5314187854037676,
+      "failure_f1": 0.6043898419357255,
+      "confusion_matrix": [
+        [
+          4034,
+          3557
+        ],
+        [
+          1724,
+          16391
+        ]
+      ],
+      "classification_error_rate": 0.20543841904613713,
+      "missed_failures": 3557,
+      "n": 25706
+    },
+    "convergence_warning": false,
+    "status": "candidate for user review; not frozen"
+  },
+  {
+    "classifier": "RandomForest",
+    "id": "RandomForest_38",
+    "family": "RandomForest",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "max_features": "sqrt",
+      "bootstrap": true,
+      "random_state": 42,
+      "n_jobs": 2
+    },
+    "components": null,
+    "validation": {
+      "accuracy": 0.8287948338909205,
+      "failure_precision": 0.7814043754410727,
+      "failure_recall": 0.5834540903701753,
+      "failure_f1": 0.668074515423486,
+      "confusion_matrix": [
+        [
+          4429,
+          3162
+        ],
+        [
+          1239,
+          16876
+        ]
+      ],
+      "classification_error_rate": 0.17120516610907954,
+      "missed_failures": 3162,
+      "n": 25706
+    },
+    "convergence_warning": false,
+    "status": "candidate for user review; not frozen"
+  },
+  {
+    "classifier": "KNN",
+    "id": "KNN_40",
+    "family": "KNN",
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "algorithm": "brute",
+      "n_jobs": 2
+    },
+    "components": null,
+    "validation": {
+      "accuracy": 0.7698591768458726,
+      "failure_precision": 0.659858751670166,
+      "failure_recall": 0.45540771966802795,
+      "failure_f1": 0.5388932190179268,
+      "confusion_matrix": [
+        [
+          3457,
+          4134
+        ],
+        [
+          1782,
+          16333
+        ]
+      ],
+      "classification_error_rate": 0.23014082315412743,
+      "missed_failures": 4134,
+      "n": 25706
+    },
+    "convergence_warning": false,
+    "status": "candidate for user review; not frozen"
+  },
+  {
+    "classifier": "SVM",
+    "id": "LinearSVC_02",
+    "family": "LinearSVC",
+    "parameters": {
+      "C": 1,
+      "dual": false,
+      "max_iter": 10000,
+      "random_state": 42
+    },
+    "components": null,
+    "validation": {
+      "accuracy": 0.8053372753442776,
+      "failure_precision": 0.7397590361445783,
+      "failure_recall": 0.5257541825846397,
+      "failure_f1": 0.6146619436316033,
+      "confusion_matrix": [
+        [
+          3991,
+          3600
+        ],
+        [
+          1404,
+          16711
+        ]
+      ],
+      "classification_error_rate": 0.19466272465572243,
+      "missed_failures": 3600,
+      "n": 25706
+    },
+    "convergence_warning": false,
+    "status": "candidate for user review; not frozen"
+  },
+  {
+    "classifier": "MLP",
+    "id": "MLP_09",
+    "family": "MLP",
+    "parameters": {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 0.0001,
+      "solver": "adam",
+      "learning_rate_init": 0.001,
+      "batch_size": 256,
+      "max_iter": 200,
+      "early_stopping": false,
+      "random_state": 42,
+      "tol": 0.0001,
+      "n_iter_no_change": 20
+    },
+    "components": null,
+    "validation": {
+      "accuracy": 0.7958453279390025,
+      "failure_precision": 0.6839378238341969,
+      "failure_recall": 0.573837439072586,
+      "failure_f1": 0.6240687679083095,
+      "confusion_matrix": [
+        [
+          4356,
+          3235
+        ],
+        [
+          2013,
+          16102
+        ]
+      ],
+      "classification_error_rate": 0.20415467206099747,
+      "missed_failures": 3235,
+      "n": 25706
+    },
+    "convergence_warning": true,
+    "status": "candidate for user review; not frozen"
+  },
+  {
+    "classifier": "GradientBoosting",
+    "id": "GradientBoosting_52",
+    "family": "GradientBoosting",
+    "parameters": {
+      "max_depth": 2,
+      "n_estimators": 200,
+      "learning_rate": 0.1,
+      "random_state": 42
+    },
+    "components": null,
+    "validation": {
+      "accuracy": 0.82583832568272,
+      "failure_precision": 0.7875877355005542,
+      "failure_recall": 0.5617178237386379,
+      "failure_f1": 0.6557477893118031,
+      "confusion_matrix": [
+        [
+          4264,
+          3327
+        ],
+        [
+          1150,
+          16965
+        ]
+      ],
+      "classification_error_rate": 0.17416167431728002,
+      "missed_failures": 3327,
+      "n": 25706
+    },
+    "convergence_warning": false,
+    "status": "candidate for user review; not frozen"
+  },
+  {
+    "classifier": "XGBoost",
+    "id": "XGBoost_56",
+    "family": "XGBoost",
+    "parameters": {
+      "max_depth": 4,
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "reg_lambda": 1,
+      "reg_alpha": 0.0,
+      "tree_method": "hist",
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "n_jobs": 2,
+      "random_state": 42
+    },
+    "components": null,
+    "validation": {
+      "accuracy": 0.8271220726678596,
+      "failure_precision": 0.7872923133102063,
+      "failure_recall": 0.568041101304176,
+      "failure_f1": 0.6599326599326599,
+      "confusion_matrix": [
+        [
+          4312,
+          3279
+        ],
+        [
+          1165,
+          16950
+        ]
+      ],
+      "classification_error_rate": 0.17287792733214036,
+      "missed_failures": 3279,
+      "n": 25706
+    },
+    "convergence_warning": false,
+    "status": "candidate for user review; not frozen"
+  },
+  {
+    "classifier": "PCA_Logistic",
+    "id": "PCA_Logistic_19",
+    "family": "PCA_Logistic",
+    "parameters": {
+      "C": 1.0,
+      "max_iter": 1000
+    },
+    "components": 100,
+    "validation": {
+      "accuracy": 0.8028086827977904,
+      "failure_precision": 0.7303617099013519,
+      "failure_recall": 0.526676327229614,
+      "failure_f1": 0.6120168388825106,
+      "confusion_matrix": [
+        [
+          3998,
+          3593
+        ],
+        [
+          1476,
+          16639
+        ]
+      ],
+      "classification_error_rate": 0.19719131720220962,
+      "missed_failures": 3593,
+      "n": 25706
+    },
+    "convergence_warning": false,
+    "status": "candidate for user review; not frozen"
+  }
+]

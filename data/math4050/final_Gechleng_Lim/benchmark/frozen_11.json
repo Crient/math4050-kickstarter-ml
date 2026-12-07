@@ -1,0 +1,145 @@
+{
+  "spec": {
+    "id": "frozen_11",
+    "family": "RBF_SVC",
+    "params": {
+      "C": 1,
+      "gamma": "scale",
+      "probability": false,
+      "cache_size": 512
+    },
+    "representation": "log1p_goal_age"
+  },
+  "phase": "benchmark",
+  "status": "complete",
+  "freeze_sha256": "46ab62b1b6f8a650cffa1757a40fe647a858c65d8adfb0e41cbebc10474bac1d",
+  "context": {
+    "source_sha256": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.11.2"
+    },
+    "python": "3.13.0"
+  },
+  "final_source_sha256": "fd0ea8f0580e45d004b9d75c0dc51cb8f32165f103e7c6325461f222fd28161f",
+  "training_years": [
+    2024,
+    2025
+  ],
+  "evaluation_year": 2026,
+  "training_rows": 46287,
+  "evaluation_rows": 16788,
+  "matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted",
+    "labels": [
+      0,
+      1
+    ]
+  },
+  "threshold": "estimator predict default",
+  "sampling": null,
+  "fit_seconds": 30.474077000049874,
+  "training_predict_seconds": 15.207547833910212,
+  "training": {
+    "accuracy": 0.8563743599714823,
+    "failure_precision": 0.844142074571479,
+    "failure_recall": 0.6617260008311401,
+    "failure_f1": 0.7418853859294922,
+    "confusion_matrix": [
+      [
+        9554,
+        4884
+      ],
+      [
+        1764,
+        30085
+      ]
+    ],
+    "classification_error_rate": 0.14362564002851774,
+    "missed_failures": 4884,
+    "n": 46287
+  },
+  "evaluation_predict_seconds": 5.478719582781196,
+  "benchmark": {
+    "accuracy": 0.8522158684774839,
+    "failure_precision": 0.7575653370013755,
+    "failure_recall": 0.5536566976627293,
+    "failure_f1": 0.6397560621460723,
+    "confusion_matrix": [
+      [
+        2203,
+        1776
+      ],
+      [
+        705,
+        12104
+      ]
+    ],
+    "classification_error_rate": 0.14778413152251613,
+    "missed_failures": 1776,
+    "n": 16788
+  },
+  "warnings": [
+    {
+      "category": "FutureWarning",
+      "message": "The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`"
+    }
+  ],
+  "convergence_warning": false,
+  "exact_estimator_parameters": {
+    "C": 1,
+    "break_ties": false,
+    "cache_size": 512,
+    "class_weight": null,
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "scale",
+    "kernel": "rbf",
+    "max_iter": -1,
+    "probability": false,
+    "random_state": null,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  },
+  "encoded_columns": 224,
+  "encoder_category_counts": [
+    12,
+    15,
+    25,
+    160,
+    7
+  ],
+  "unknown_evaluation_categories": {
+    "launch_month": [],
+    "main_category": [],
+    "country": [],
+    "subcategory": [
+      "Audiobooks",
+      "STL",
+      "TTRPG",
+      "Taxidermy"
+    ],
+    "launch_weekday": []
+  },
+  "dense_float64_input_bytes": 113030400,
+  "preprocessing_fit_rows": 46287,
+  "numeric_imputer_statistics": [
+    3100.0,
+    30.0,
+    6.0,
+    17.0,
+    23.82804398148148
+  ],
+  "n_iter_": [
+    37808
+  ],
+  "fit_status_": 0,
+  "_gamma": 0.10112866817155758
+}

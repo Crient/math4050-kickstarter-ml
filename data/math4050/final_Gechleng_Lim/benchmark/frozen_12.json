@@ -1,0 +1,129 @@
+{
+  "spec": {
+    "id": "frozen_12",
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "algorithm": "brute",
+      "n_jobs": 2
+    },
+    "representation": "log1p_goal_age"
+  },
+  "phase": "benchmark",
+  "status": "complete",
+  "freeze_sha256": "46ab62b1b6f8a650cffa1757a40fe647a858c65d8adfb0e41cbebc10474bac1d",
+  "context": {
+    "source_sha256": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.11.2"
+    },
+    "python": "3.13.0"
+  },
+  "final_source_sha256": "fd0ea8f0580e45d004b9d75c0dc51cb8f32165f103e7c6325461f222fd28161f",
+  "training_years": [
+    2024,
+    2025
+  ],
+  "evaluation_year": 2026,
+  "training_rows": 46287,
+  "evaluation_rows": 16788,
+  "matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted",
+    "labels": [
+      0,
+      1
+    ]
+  },
+  "threshold": "estimator predict default",
+  "sampling": null,
+  "fit_seconds": 0.037206250010058284,
+  "training_predict_seconds": 17.629198750015348,
+  "training": {
+    "accuracy": 0.852442370427982,
+    "failure_precision": 0.8437556479305982,
+    "failure_recall": 0.6466962183127857,
+    "failure_f1": 0.7321988707653702,
+    "confusion_matrix": [
+      [
+        9337,
+        5101
+      ],
+      [
+        1729,
+        30120
+      ]
+    ],
+    "classification_error_rate": 0.147557629572018,
+    "missed_failures": 5101,
+    "n": 46287
+  },
+  "evaluation_predict_seconds": 6.289556083967909,
+  "benchmark": {
+    "accuracy": 0.8268406004288777,
+    "failure_precision": 0.6904761904761905,
+    "failure_recall": 0.48831364664488563,
+    "failure_f1": 0.5720594729868983,
+    "confusion_matrix": [
+      [
+        1943,
+        2036
+      ],
+      [
+        871,
+        11938
+      ]
+    ],
+    "classification_error_rate": 0.17315939957112225,
+    "missed_failures": 2036,
+    "n": 16788
+  },
+  "warnings": [],
+  "convergence_warning": false,
+  "exact_estimator_parameters": {
+    "algorithm": "brute",
+    "leaf_size": 30,
+    "metric": "euclidean",
+    "metric_params": null,
+    "n_jobs": 2,
+    "n_neighbors": 5,
+    "p": 2,
+    "weights": "uniform"
+  },
+  "encoded_columns": 224,
+  "encoder_category_counts": [
+    12,
+    15,
+    25,
+    160,
+    7
+  ],
+  "unknown_evaluation_categories": {
+    "launch_month": [],
+    "main_category": [],
+    "country": [],
+    "subcategory": [
+      "Audiobooks",
+      "STL",
+      "TTRPG",
+      "Taxidermy"
+    ],
+    "launch_weekday": []
+  },
+  "dense_float64_input_bytes": 113030400,
+  "preprocessing_fit_rows": 46287,
+  "numeric_imputer_statistics": [
+    3100.0,
+    30.0,
+    6.0,
+    17.0,
+    23.82804398148148
+  ]
+}

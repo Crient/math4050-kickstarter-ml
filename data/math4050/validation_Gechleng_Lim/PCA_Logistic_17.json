@@ -1,0 +1,179 @@
+{
+  "spec": {
+    "id": "PCA_Logistic_17",
+    "family": "PCA_Logistic",
+    "params": {
+      "C": 1.0,
+      "max_iter": 1000
+    },
+    "representation": "primary",
+    "components": 20
+  },
+  "context": {
+    "source_sha256": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.11.2"
+    },
+    "python": "3.13.0"
+  },
+  "status": "complete",
+  "training_years": [
+    2024
+  ],
+  "validation_years": [
+    2025
+  ],
+  "training_rows": 20581,
+  "validation_rows": 25706,
+  "sampling": null,
+  "fit_includes_preprocessing": true,
+  "classification_threshold": "estimator predict default; no calibration or threshold tuning",
+  "seed": null,
+  "matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted",
+    "class_order": [
+      0,
+      1
+    ]
+  },
+  "dense_memory_estimate": {
+    "train_float64_bytes": 36881152,
+    "validation_float64_bytes": 46065152,
+    "allowance_for_four_copies_bytes": 331785216,
+    "note": "Full-cohort 224-column representation; under 320 MiB for four copies. PCA is centered full SVD; no TruncatedSVD."
+  },
+  "fit_seconds": 0.1621517080347985,
+  "train_predict_seconds": 0.011432041879743338,
+  "training": {
+    "accuracy": 0.7383023176716389,
+    "failure_precision": 0.6783882783882784,
+    "failure_recall": 0.4057251350956623,
+    "failure_f1": 0.5077682324986291,
+    "confusion_matrix": [
+      [
+        2778,
+        4069
+      ],
+      [
+        1317,
+        12417
+      ]
+    ],
+    "classification_error_rate": 0.2616976823283611,
+    "missed_failures": 4069,
+    "n": 20581
+  },
+  "validation_predict_seconds": 0.013323083985596895,
+  "validation": {
+    "accuracy": 0.7604839337119739,
+    "failure_precision": 0.6704707560627675,
+    "failure_recall": 0.37149255697536554,
+    "failure_f1": 0.47808764940239046,
+    "confusion_matrix": [
+      [
+        2820,
+        4771
+      ],
+      [
+        1386,
+        16729
+      ]
+    ],
+    "classification_error_rate": 0.23951606628802613,
+    "missed_failures": 4771,
+    "n": 25706
+  },
+  "warnings": [],
+  "encoded_columns": 224,
+  "estimator_parameters": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": null,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "preprocessing_parameters": {
+    "numeric": [
+      "funding_goal_usd",
+      "duration_days",
+      "title_word_count",
+      "blurb_word_count",
+      "project_age_at_launch_days"
+    ],
+    "categorical": [
+      "launch_month",
+      "main_category",
+      "country",
+      "subcategory",
+      "launch_weekday"
+    ],
+    "imputation": "training median",
+    "scaling": "training StandardScaler",
+    "one_hot": "training categories; unknown ignore",
+    "representation": "primary"
+  },
+  "n_iter_": [
+    20
+  ],
+  "convergence_warning": false,
+  "explained_variance_ratio": [
+    0.1376159617462803,
+    0.11379511354834025,
+    0.10745555920230906,
+    0.10566682320907685,
+    0.07771148369538455,
+    0.03301519029356887,
+    0.02668596360861088,
+    0.024316495975295088,
+    0.016654272861482754,
+    0.01619370858685264,
+    0.015614065516086153,
+    0.014884888809659469,
+    0.013676929285966465,
+    0.013203312069700289,
+    0.011826511246189674,
+    0.011421304478121138,
+    0.01018780854975256,
+    0.009824285338750082,
+    0.009720127289862051,
+    0.009496363803234101
+  ],
+  "cumulative_explained_variance": [
+    0.1376159617462803,
+    0.25141107529462053,
+    0.35886663449692957,
+    0.4645334577060064,
+    0.542244941401391,
+    0.5752601316949599,
+    0.6019460953035708,
+    0.6262625912788659,
+    0.6429168641403487,
+    0.6591105727272013,
+    0.6747246382432874,
+    0.6896095270529469,
+    0.7032864563389133,
+    0.7164897684086136,
+    0.7283162796548033,
+    0.7397375841329245,
+    0.749925392682677,
+    0.7597496780214271,
+    0.7694698053112892,
+    0.7789661691145233
+  ],
+  "pca_centered": true
+}

@@ -1,0 +1,753 @@
+{
+  "specs": [
+    {
+      "id": "LinearSVC_00",
+      "family": "LinearSVC",
+      "params": {
+        "C": 0.01,
+        "dual": false,
+        "max_iter": 10000,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "LinearSVC_01",
+      "family": "LinearSVC",
+      "params": {
+        "C": 0.1,
+        "dual": false,
+        "max_iter": 10000,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "LinearSVC_02",
+      "family": "LinearSVC",
+      "params": {
+        "C": 1,
+        "dual": false,
+        "max_iter": 10000,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "LinearSVC_03",
+      "family": "LinearSVC",
+      "params": {
+        "C": 10,
+        "dual": false,
+        "max_iter": 10000,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RBF_SVC_04",
+      "family": "RBF_SVC",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale",
+        "probability": false,
+        "cache_size": 512
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RBF_SVC_05",
+      "family": "RBF_SVC",
+      "params": {
+        "C": 1,
+        "gamma": "scale",
+        "probability": false,
+        "cache_size": 512
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RBF_SVC_06",
+      "family": "RBF_SVC",
+      "params": {
+        "C": 10,
+        "gamma": "scale",
+        "probability": false,
+        "cache_size": 512
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RBF_SVC_07",
+      "family": "RBF_SVC",
+      "params": {
+        "C": 1,
+        "gamma": 0.001,
+        "probability": false,
+        "cache_size": 512
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RBF_SVC_08",
+      "family": "RBF_SVC",
+      "params": {
+        "C": 1,
+        "gamma": 0.1,
+        "probability": false,
+        "cache_size": 512
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "MLP_09",
+      "family": "MLP",
+      "params": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.0001,
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "batch_size": 256,
+        "max_iter": 200,
+        "early_stopping": false,
+        "random_state": 42,
+        "tol": 0.0001,
+        "n_iter_no_change": 20
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "MLP_10",
+      "family": "MLP",
+      "params": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.01,
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "batch_size": 256,
+        "max_iter": 200,
+        "early_stopping": false,
+        "random_state": 42,
+        "tol": 0.0001,
+        "n_iter_no_change": 20
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "MLP_11",
+      "family": "MLP",
+      "params": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.0001,
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "batch_size": 256,
+        "max_iter": 200,
+        "early_stopping": false,
+        "random_state": 42,
+        "tol": 0.0001,
+        "n_iter_no_change": 20
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "MLP_12",
+      "family": "MLP",
+      "params": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01,
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "batch_size": 256,
+        "max_iter": 200,
+        "early_stopping": false,
+        "random_state": 42,
+        "tol": 0.0001,
+        "n_iter_no_change": 20
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "MLP_13",
+      "family": "MLP",
+      "params": {
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "alpha": 0.0001,
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "batch_size": 256,
+        "max_iter": 200,
+        "early_stopping": false,
+        "random_state": 42,
+        "tol": 0.0001,
+        "n_iter_no_change": 20
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "MLP_14",
+      "family": "MLP",
+      "params": {
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "alpha": 0.01,
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "batch_size": 256,
+        "max_iter": 200,
+        "early_stopping": false,
+        "random_state": 42,
+        "tol": 0.0001,
+        "n_iter_no_change": 20
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "PCA_matched_no_reduction",
+      "family": "PCA_Logistic",
+      "params": {
+        "C": 1.0,
+        "max_iter": 1000
+      },
+      "representation": "primary",
+      "components": null
+    },
+    {
+      "id": "PCA_Logistic_16",
+      "family": "PCA_Logistic",
+      "params": {
+        "C": 1.0,
+        "max_iter": 1000
+      },
+      "representation": "primary",
+      "components": 5
+    },
+    {
+      "id": "PCA_Logistic_17",
+      "family": "PCA_Logistic",
+      "params": {
+        "C": 1.0,
+        "max_iter": 1000
+      },
+      "representation": "primary",
+      "components": 20
+    },
+    {
+      "id": "PCA_Logistic_18",
+      "family": "PCA_Logistic",
+      "params": {
+        "C": 1.0,
+        "max_iter": 1000
+      },
+      "representation": "primary",
+      "components": 50
+    },
+    {
+      "id": "PCA_Logistic_19",
+      "family": "PCA_Logistic",
+      "params": {
+        "C": 1.0,
+        "max_iter": 1000
+      },
+      "representation": "primary",
+      "components": 100
+    },
+    {
+      "id": "Null_20",
+      "family": "Null",
+      "params": {
+        "strategy": "most_frequent"
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "LogisticRegression_21",
+      "family": "LogisticRegression",
+      "params": {
+        "C": 0.01,
+        "max_iter": 1000
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "LogisticRegression_22",
+      "family": "LogisticRegression",
+      "params": {
+        "C": 0.1,
+        "max_iter": 1000
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "LogisticRegression_23",
+      "family": "LogisticRegression",
+      "params": {
+        "C": 1,
+        "max_iter": 1000
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "LogisticRegression_24",
+      "family": "LogisticRegression",
+      "params": {
+        "C": 10,
+        "max_iter": 1000
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "LogisticRegression_25",
+      "family": "LogisticRegression",
+      "params": {
+        "C": 100,
+        "max_iter": 1000
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "DecisionTree_26",
+      "family": "DecisionTree",
+      "params": {
+        "max_depth": 1,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "DecisionTree_27",
+      "family": "DecisionTree",
+      "params": {
+        "max_depth": 2,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "DecisionTree_28",
+      "family": "DecisionTree",
+      "params": {
+        "max_depth": 3,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "DecisionTree_29",
+      "family": "DecisionTree",
+      "params": {
+        "max_depth": 5,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "DecisionTree_30",
+      "family": "DecisionTree",
+      "params": {
+        "max_depth": 8,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "DecisionTree_31",
+      "family": "DecisionTree",
+      "params": {
+        "max_depth": 12,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "DecisionTree_32",
+      "family": "DecisionTree",
+      "params": {
+        "max_depth": 20,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "DecisionTree_33",
+      "family": "DecisionTree",
+      "params": {
+        "max_depth": null,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RandomForest_34",
+      "family": "RandomForest",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 5,
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RandomForest_35",
+      "family": "RandomForest",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RandomForest_36",
+      "family": "RandomForest",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RandomForest_37",
+      "family": "RandomForest",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 20,
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "RandomForest_38",
+      "family": "RandomForest",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "KNN_39",
+      "family": "KNN",
+      "params": {
+        "n_neighbors": 1,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "algorithm": "brute",
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "KNN_40",
+      "family": "KNN",
+      "params": {
+        "n_neighbors": 5,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "algorithm": "brute",
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "KNN_41",
+      "family": "KNN",
+      "params": {
+        "n_neighbors": 15,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "algorithm": "brute",
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "KNN_42",
+      "family": "KNN",
+      "params": {
+        "n_neighbors": 31,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "algorithm": "brute",
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "KNN_43",
+      "family": "KNN",
+      "params": {
+        "n_neighbors": 51,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "algorithm": "brute",
+        "n_jobs": 2
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "LinearSVC_44",
+      "family": "LinearSVC",
+      "params": {
+        "C": 1,
+        "dual": false,
+        "max_iter": 10000,
+        "random_state": 42
+      },
+      "representation": "log1p_goal_age"
+    },
+    {
+      "id": "RBF_SVC_45",
+      "family": "RBF_SVC",
+      "params": {
+        "C": 1,
+        "gamma": "scale",
+        "probability": false,
+        "cache_size": 512
+      },
+      "representation": "log1p_goal_age"
+    },
+    {
+      "id": "KNN_46",
+      "family": "KNN",
+      "params": {
+        "n_neighbors": 5,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "algorithm": "brute",
+        "n_jobs": 2
+      },
+      "representation": "log1p_goal_age"
+    },
+    {
+      "id": "KNN_47",
+      "family": "KNN",
+      "params": {
+        "n_neighbors": 15,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "algorithm": "brute",
+        "n_jobs": 2
+      },
+      "representation": "log1p_goal_age"
+    },
+    {
+      "id": "GradientBoosting_48",
+      "family": "GradientBoosting",
+      "params": {
+        "max_depth": 1,
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "GradientBoosting_49",
+      "family": "GradientBoosting",
+      "params": {
+        "max_depth": 2,
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "GradientBoosting_50",
+      "family": "GradientBoosting",
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "GradientBoosting_51",
+      "family": "GradientBoosting",
+      "params": {
+        "max_depth": 2,
+        "n_estimators": 50,
+        "learning_rate": 0.1,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "GradientBoosting_52",
+      "family": "GradientBoosting",
+      "params": {
+        "max_depth": 2,
+        "n_estimators": 200,
+        "learning_rate": 0.1,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "GradientBoosting_53",
+      "family": "GradientBoosting",
+      "params": {
+        "max_depth": 2,
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "XGBoost_54",
+      "family": "XGBoost",
+      "params": {
+        "max_depth": 2,
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "reg_lambda": 1,
+        "reg_alpha": 0.0,
+        "tree_method": "hist",
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": 2,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "XGBoost_55",
+      "family": "XGBoost",
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "reg_lambda": 1,
+        "reg_alpha": 0.0,
+        "tree_method": "hist",
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": 2,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "XGBoost_56",
+      "family": "XGBoost",
+      "params": {
+        "max_depth": 4,
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "reg_lambda": 1,
+        "reg_alpha": 0.0,
+        "tree_method": "hist",
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": 2,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "XGBoost_57",
+      "family": "XGBoost",
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 50,
+        "learning_rate": 0.1,
+        "reg_lambda": 1,
+        "reg_alpha": 0.0,
+        "tree_method": "hist",
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": 2,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "XGBoost_58",
+      "family": "XGBoost",
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "reg_lambda": 1,
+        "reg_alpha": 0.0,
+        "tree_method": "hist",
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": 2,
+        "random_state": 42
+      },
+      "representation": "primary"
+    },
+    {
+      "id": "XGBoost_59",
+      "family": "XGBoost",
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "reg_lambda": 10,
+        "reg_alpha": 0.0,
+        "tree_method": "hist",
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": 2,
+        "random_state": 42
+      },
+      "representation": "primary"
+    }
+  ],
+  "context": {
+    "source_sha256": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.11.2"
+    },
+    "python": "3.13.0"
+  },
+  "selection_rule": "failure F1, then accuracy, then simplicity where meaningful; advisory only; established after historical four-model review",
+  "thresholds": "default",
+  "budget_seconds_per_candidate": 300,
+  "early_stopping": "not used; all candidates fit only 2024; no internal preprocessing separation issue",
+  "gamma_design": "At C=1, compare scale with fixed 0.001 and 0.1; chosen before new scores",
+  "priority": "SVM, MLP, PCA, bounded historical reproduction, sensitivity, boosting",
+  "historical_evidence": "unchanged notebook and prior review packet",
+  "validation_grid_maxima": "not unbiased generalization estimates"
+}

@@ -1,0 +1,1207 @@
+{
+  "created_utc": "2026-12-05T04:39:00.591756+00:00",
+  "authorization": "User attachment final phases A-G; before any new 2026 predictions",
+  "selection_rule": "2025 failure F1, then accuracy, then meaningful simplicity; rule established after initial four-model review; default thresholds",
+  "selection_evidence": "Only preserved 2024-training/2025-validation records and bounded MLP-duration follow-up; no new 2026 metrics used",
+  "benchmark_status_at_freeze": "Not started; reused 2026 benchmark, previously inspected in DATA3125",
+  "primary_validation_leader_before_followup": "RandomForest",
+  "preprocessing": {
+    "features": [
+      "funding_goal_usd",
+      "duration_days",
+      "launch_month",
+      "main_category",
+      "country",
+      "subcategory",
+      "title_word_count",
+      "blurb_word_count",
+      "project_age_at_launch_days",
+      "launch_weekday"
+    ],
+    "numeric": [
+      "funding_goal_usd",
+      "duration_days",
+      "title_word_count",
+      "blurb_word_count",
+      "project_age_at_launch_days"
+    ],
+    "categorical": [
+      "launch_month",
+      "main_category",
+      "country",
+      "subcategory",
+      "launch_weekday"
+    ],
+    "steps": "training median, StandardScaler, OneHotEncoder unknown ignore",
+    "sensitivity": "log1p goal and age only, before scaling",
+    "PCA": "centered full SVD; dense; matched LogisticRegression C=1",
+    "fit_scope_final": "2024\u20132025 only; refit PCA and encoder; recompute dimension/variance"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.11.2"
+  },
+  "python": "3.13.0",
+  "source_hashes": {
+    "code/math4050_final_Gechleng_Lim.py": "fd0ea8f0580e45d004b9d75c0dc51cb8f32165f103e7c6325461f222fd28161f",
+    "code/math4050_experiments_Gechleng_Lim.py": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+    "code/math4050_data_Gechleng_Lim.py": "416b693df93ad8c3198c7c5e855305a04f9dbef88e1dbca4164a661d4295894b",
+    "code/math4050_local_runtime_Gechleng_Lim.py": "fd94f3208b8a3f654199825071543c8ea0a94dd59cb33063fba999652c03c0c1",
+    "code/kickstarter.py": "0168e96a716b5e7246f2928897c120d9bb85851e9f00db809038b08fc4a03fae"
+  },
+  "dataset_hashes": {
+    "data/kickstarter_cleaned_2024_2026.csv": "b6c852abfce2d0dced78816e348edc59b3b919485f0401e123d7764a77fb3e2e",
+    "data/math4050_campaign_features.csv": "fc088e33ef63eee76a240b8b26d2545941e06942729e93dad31a889149565f4e"
+  },
+  "groups": {
+    "null": [
+      {
+        "label": "Null",
+        "id": "frozen_00"
+      }
+    ],
+    "primary": [
+      {
+        "label": "LogisticRegression",
+        "id": "frozen_01"
+      },
+      {
+        "label": "DecisionTree",
+        "id": "frozen_02"
+      },
+      {
+        "label": "RandomForest",
+        "id": "frozen_03"
+      },
+      {
+        "label": "KNN",
+        "id": "frozen_04"
+      },
+      {
+        "label": "SVM",
+        "id": "frozen_05"
+      },
+      {
+        "label": "MLP",
+        "id": "frozen_06"
+      },
+      {
+        "label": "GradientBoosting",
+        "id": "frozen_07"
+      },
+      {
+        "label": "XGBoost",
+        "id": "frozen_08"
+      }
+    ],
+    "sensitivity": [
+      {
+        "label": "LinearSVC C=1 original",
+        "id": "frozen_05"
+      },
+      {
+        "label": "LinearSVC C=1 log1p",
+        "id": "frozen_09"
+      },
+      {
+        "label": "RBF SVC C=1 gamma=scale original",
+        "id": "frozen_10"
+      },
+      {
+        "label": "RBF SVC C=1 gamma=scale log1p",
+        "id": "frozen_11"
+      },
+      {
+        "label": "KNN k=5 original",
+        "id": "frozen_04"
+      },
+      {
+        "label": "KNN k=5 log1p",
+        "id": "frozen_12"
+      },
+      {
+        "label": "KNN k=15 original",
+        "id": "frozen_13"
+      },
+      {
+        "label": "KNN k=15 log1p",
+        "id": "frozen_14"
+      }
+    ],
+    "pca": [
+      {
+        "label": "Logistic C=1 no PCA",
+        "id": "frozen_15"
+      },
+      {
+        "label": "Logistic C=1 PCA100",
+        "id": "frozen_16"
+      }
+    ]
+  },
+  "unique_models": [
+    {
+      "spec": {
+        "id": "frozen_00",
+        "family": "Null",
+        "params": {
+          "strategy": "most_frequent"
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "constant": null,
+        "random_state": null,
+        "strategy": "most_frequent"
+      },
+      "selection_source_id": "Null_20",
+      "validation_metrics": {
+        "accuracy": 0.704699291994087,
+        "failure_precision": 0.0,
+        "failure_recall": 0.0,
+        "failure_f1": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            7591
+          ],
+          [
+            0,
+            18115
+          ]
+        ],
+        "classification_error_rate": 0.295300708005913,
+        "missed_failures": 7591,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_01",
+        "family": "LogisticRegression",
+        "params": {
+          "C": 100,
+          "max_iter": 1000
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "C": 100,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": null,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "selection_source_id": "LogisticRegression_25",
+      "validation_metrics": {
+        "accuracy": 0.8075546565004279,
+        "failure_precision": 0.737342908438061,
+        "failure_recall": 0.5410354367013569,
+        "failure_f1": 0.6241167084568042,
+        "confusion_matrix": [
+          [
+            4107,
+            3484
+          ],
+          [
+            1463,
+            16652
+          ]
+        ],
+        "classification_error_rate": 0.1924453434995721,
+        "missed_failures": 3484,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_02",
+        "family": "DecisionTree",
+        "params": {
+          "max_depth": 12,
+          "random_state": 42
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 12,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "selection_source_id": "DecisionTree_31",
+      "validation_metrics": {
+        "accuracy": 0.7945615809538629,
+        "failure_precision": 0.70059048280653,
+        "failure_recall": 0.5314187854037676,
+        "failure_f1": 0.6043898419357255,
+        "confusion_matrix": [
+          [
+            4034,
+            3557
+          ],
+          [
+            1724,
+            16391
+          ]
+        ],
+        "classification_error_rate": 0.20543841904613713,
+        "missed_failures": 3557,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_03",
+        "family": "RandomForest",
+        "params": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "max_features": "sqrt",
+          "bootstrap": true,
+          "random_state": 42,
+          "n_jobs": 2
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "selection_source_id": "RandomForest_38",
+      "validation_metrics": {
+        "accuracy": 0.8287948338909205,
+        "failure_precision": 0.7814043754410727,
+        "failure_recall": 0.5834540903701753,
+        "failure_f1": 0.668074515423486,
+        "confusion_matrix": [
+          [
+            4429,
+            3162
+          ],
+          [
+            1239,
+            16876
+          ]
+        ],
+        "classification_error_rate": 0.17120516610907954,
+        "missed_failures": 3162,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_04",
+        "family": "KNN",
+        "params": {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "metric": "euclidean",
+          "algorithm": "brute",
+          "n_jobs": 2
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "algorithm": "brute",
+        "leaf_size": 30,
+        "metric": "euclidean",
+        "metric_params": null,
+        "n_jobs": 2,
+        "n_neighbors": 5,
+        "p": 2,
+        "weights": "uniform"
+      },
+      "selection_source_id": "KNN_40",
+      "validation_metrics": {
+        "accuracy": 0.7698591768458726,
+        "failure_precision": 0.659858751670166,
+        "failure_recall": 0.45540771966802795,
+        "failure_f1": 0.5388932190179268,
+        "confusion_matrix": [
+          [
+            3457,
+            4134
+          ],
+          [
+            1782,
+            16333
+          ]
+        ],
+        "classification_error_rate": 0.23014082315412743,
+        "missed_failures": 4134,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_05",
+        "family": "LinearSVC",
+        "params": {
+          "C": 1,
+          "dual": false,
+          "max_iter": 10000,
+          "random_state": 42
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "C": 1,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 10000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 42,
+        "tol": 0.0001,
+        "verbose": 0
+      },
+      "selection_source_id": "LinearSVC_02",
+      "validation_metrics": {
+        "accuracy": 0.8053372753442776,
+        "failure_precision": 0.7397590361445783,
+        "failure_recall": 0.5257541825846397,
+        "failure_f1": 0.6146619436316033,
+        "confusion_matrix": [
+          [
+            3991,
+            3600
+          ],
+          [
+            1404,
+            16711
+          ]
+        ],
+        "classification_error_rate": 0.19466272465572243,
+        "missed_failures": 3600,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_06",
+        "family": "MLP",
+        "params": {
+          "hidden_layer_sizes": [
+            32
+          ],
+          "alpha": 0.0001,
+          "solver": "adam",
+          "learning_rate_init": 0.001,
+          "batch_size": 256,
+          "max_iter": 50,
+          "early_stopping": false,
+          "random_state": 42,
+          "tol": 0.0001,
+          "n_iter_no_change": 20
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "activation": "relu",
+        "alpha": 0.0001,
+        "batch_size": 256,
+        "beta_1": 0.9,
+        "beta_2": 0.999,
+        "early_stopping": false,
+        "epsilon": 1e-08,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate": "constant",
+        "learning_rate_init": 0.001,
+        "max_fun": 15000,
+        "max_iter": 50,
+        "momentum": 0.9,
+        "n_iter_no_change": 20,
+        "nesterovs_momentum": true,
+        "power_t": 0.5,
+        "random_state": 42,
+        "shuffle": true,
+        "solver": "adam",
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": false,
+        "warm_start": false
+      },
+      "selection_source_id": "MLP_duration_50",
+      "validation_metrics": {
+        "accuracy": 0.8114447988796389,
+        "failure_precision": 0.7295081967213115,
+        "failure_recall": 0.5744961138189962,
+        "failure_f1": 0.6427887095585526,
+        "confusion_matrix": [
+          [
+            4361,
+            3230
+          ],
+          [
+            1617,
+            16498
+          ]
+        ],
+        "classification_error_rate": 0.18855520112036106,
+        "missed_failures": 3230,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_07",
+        "family": "GradientBoosting",
+        "params": {
+          "max_depth": 2,
+          "n_estimators": 200,
+          "learning_rate": 0.1,
+          "random_state": 42
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 2,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 200,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "selection_source_id": "GradientBoosting_52",
+      "validation_metrics": {
+        "accuracy": 0.82583832568272,
+        "failure_precision": 0.7875877355005542,
+        "failure_recall": 0.5617178237386379,
+        "failure_f1": 0.6557477893118031,
+        "confusion_matrix": [
+          [
+            4264,
+            3327
+          ],
+          [
+            1150,
+            16965
+          ]
+        ],
+        "classification_error_rate": 0.17416167431728002,
+        "missed_failures": 3327,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_08",
+        "family": "XGBoost",
+        "params": {
+          "max_depth": 4,
+          "n_estimators": 100,
+          "learning_rate": 0.1,
+          "reg_lambda": 1,
+          "reg_alpha": 0.0,
+          "tree_method": "hist",
+          "objective": "binary:logistic",
+          "eval_metric": "logloss",
+          "n_jobs": 2,
+          "random_state": 42
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": null,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.1,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 4,
+        "max_leaves": null,
+        "min_child_weight": null,
+        "missing": "nan",
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 100,
+        "n_jobs": 2,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": null,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      },
+      "selection_source_id": "XGBoost_56",
+      "validation_metrics": {
+        "accuracy": 0.8271220726678596,
+        "failure_precision": 0.7872923133102063,
+        "failure_recall": 0.568041101304176,
+        "failure_f1": 0.6599326599326599,
+        "confusion_matrix": [
+          [
+            4312,
+            3279
+          ],
+          [
+            1165,
+            16950
+          ]
+        ],
+        "classification_error_rate": 0.17287792733214036,
+        "missed_failures": 3279,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_09",
+        "family": "LinearSVC",
+        "params": {
+          "C": 1,
+          "dual": false,
+          "max_iter": 10000,
+          "random_state": 42
+        },
+        "representation": "log1p_goal_age"
+      },
+      "exact_estimator_parameters": {
+        "C": 1,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 10000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 42,
+        "tol": 0.0001,
+        "verbose": 0
+      },
+      "selection_source_id": "LinearSVC_44",
+      "validation_metrics": {
+        "accuracy": 0.8281724111102466,
+        "failure_precision": 0.7676222596964587,
+        "failure_recall": 0.5996574891318667,
+        "failure_f1": 0.6733229790695955,
+        "confusion_matrix": [
+          [
+            4552,
+            3039
+          ],
+          [
+            1378,
+            16737
+          ]
+        ],
+        "classification_error_rate": 0.17182758888975336,
+        "missed_failures": 3039,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_10",
+        "family": "RBF_SVC",
+        "params": {
+          "C": 1,
+          "gamma": "scale",
+          "probability": false,
+          "cache_size": 512
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "C": 1,
+        "break_ties": false,
+        "cache_size": 512,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": false,
+        "random_state": null,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "selection_source_id": "RBF_SVC_05",
+      "validation_metrics": {
+        "accuracy": 0.8056484867346145,
+        "failure_precision": 0.7482303424526497,
+        "failure_recall": 0.5152153866420761,
+        "failure_f1": 0.610235606178811,
+        "confusion_matrix": [
+          [
+            3911,
+            3680
+          ],
+          [
+            1316,
+            16799
+          ]
+        ],
+        "classification_error_rate": 0.19435151326538547,
+        "missed_failures": 3680,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_11",
+        "family": "RBF_SVC",
+        "params": {
+          "C": 1,
+          "gamma": "scale",
+          "probability": false,
+          "cache_size": 512
+        },
+        "representation": "log1p_goal_age"
+      },
+      "exact_estimator_parameters": {
+        "C": 1,
+        "break_ties": false,
+        "cache_size": 512,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": false,
+        "random_state": null,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "selection_source_id": "RBF_SVC_45",
+      "validation_metrics": {
+        "accuracy": 0.8311678207422392,
+        "failure_precision": 0.7944213004890418,
+        "failure_recall": 0.5777894875510473,
+        "failure_f1": 0.6690054911531421,
+        "confusion_matrix": [
+          [
+            4386,
+            3205
+          ],
+          [
+            1135,
+            16980
+          ]
+        ],
+        "classification_error_rate": 0.16883217925776084,
+        "missed_failures": 3205,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_12",
+        "family": "KNN",
+        "params": {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "metric": "euclidean",
+          "algorithm": "brute",
+          "n_jobs": 2
+        },
+        "representation": "log1p_goal_age"
+      },
+      "exact_estimator_parameters": {
+        "algorithm": "brute",
+        "leaf_size": 30,
+        "metric": "euclidean",
+        "metric_params": null,
+        "n_jobs": 2,
+        "n_neighbors": 5,
+        "p": 2,
+        "weights": "uniform"
+      },
+      "selection_source_id": "KNN_46",
+      "validation_metrics": {
+        "accuracy": 0.7965455535672605,
+        "failure_precision": 0.7264530980241704,
+        "failure_recall": 0.4988802529311026,
+        "failure_f1": 0.591533895657607,
+        "confusion_matrix": [
+          [
+            3787,
+            3804
+          ],
+          [
+            1426,
+            16689
+          ]
+        ],
+        "classification_error_rate": 0.20345444643273947,
+        "missed_failures": 3804,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_13",
+        "family": "KNN",
+        "params": {
+          "n_neighbors": 15,
+          "weights": "uniform",
+          "metric": "euclidean",
+          "algorithm": "brute",
+          "n_jobs": 2
+        },
+        "representation": "primary"
+      },
+      "exact_estimator_parameters": {
+        "algorithm": "brute",
+        "leaf_size": 30,
+        "metric": "euclidean",
+        "metric_params": null,
+        "n_jobs": 2,
+        "n_neighbors": 15,
+        "p": 2,
+        "weights": "uniform"
+      },
+      "selection_source_id": "KNN_41",
+      "validation_metrics": {
+        "accuracy": 0.7783007858087606,
+        "failure_precision": 0.7102222222222222,
+        "failure_recall": 0.4210248979054143,
+        "failure_f1": 0.5286576792655694,
+        "confusion_matrix": [
+          [
+            3196,
+            4395
+          ],
+          [
+            1304,
+            16811
+          ]
+        ],
+        "classification_error_rate": 0.2216992141912394,
+        "missed_failures": 4395,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_14",
+        "family": "KNN",
+        "params": {
+          "n_neighbors": 15,
+          "weights": "uniform",
+          "metric": "euclidean",
+          "algorithm": "brute",
+          "n_jobs": 2
+        },
+        "representation": "log1p_goal_age"
+      },
+      "exact_estimator_parameters": {
+        "algorithm": "brute",
+        "leaf_size": 30,
+        "metric": "euclidean",
+        "metric_params": null,
+        "n_jobs": 2,
+        "n_neighbors": 15,
+        "p": 2,
+        "weights": "uniform"
+      },
+      "selection_source_id": "KNN_47",
+      "validation_metrics": {
+        "accuracy": 0.8077491636193884,
+        "failure_precision": 0.7884992376388587,
+        "failure_recall": 0.4768805164010012,
+        "failure_f1": 0.5943194877688392,
+        "confusion_matrix": [
+          [
+            3620,
+            3971
+          ],
+          [
+            971,
+            17144
+          ]
+        ],
+        "classification_error_rate": 0.19225083638061158,
+        "missed_failures": 3971,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_15",
+        "family": "PCA_Logistic",
+        "params": {
+          "C": 1.0,
+          "max_iter": 1000
+        },
+        "representation": "primary",
+        "components": null
+      },
+      "exact_estimator_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": null,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "selection_source_id": "PCA_matched_no_reduction",
+      "validation_metrics": {
+        "accuracy": 0.8063487123628725,
+        "failure_precision": 0.7368993653671804,
+        "failure_recall": 0.535370833882229,
+        "failure_f1": 0.6201739661223867,
+        "confusion_matrix": [
+          [
+            4064,
+            3527
+          ],
+          [
+            1451,
+            16664
+          ]
+        ],
+        "classification_error_rate": 0.19365128763712747,
+        "missed_failures": 3527,
+        "n": 25706
+      }
+    },
+    {
+      "spec": {
+        "id": "frozen_16",
+        "family": "PCA_Logistic",
+        "params": {
+          "C": 1.0,
+          "max_iter": 1000
+        },
+        "representation": "primary",
+        "components": 100
+      },
+      "exact_estimator_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": null,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "selection_source_id": "PCA_Logistic_19",
+      "validation_metrics": {
+        "accuracy": 0.8028086827977904,
+        "failure_precision": 0.7303617099013519,
+        "failure_recall": 0.526676327229614,
+        "failure_f1": 0.6120168388825106,
+        "confusion_matrix": [
+          [
+            3998,
+            3593
+          ],
+          [
+            1476,
+            16639
+          ]
+        ],
+        "classification_error_rate": 0.19719131720220962,
+        "missed_failures": 3593,
+        "n": 25706
+      }
+    }
+  ],
+  "mlp_selection": {
+    "selected_budget": 50,
+    "rule": "validation failure F1, accuracy, smaller epoch budget for exact ties",
+    "source_id": "MLP_duration_50",
+    "finite_optimizer_budget": true,
+    "record": {
+      "spec": {
+        "id": "MLP_duration_50",
+        "family": "MLP",
+        "params": {
+          "hidden_layer_sizes": [
+            32
+          ],
+          "alpha": 0.0001,
+          "solver": "adam",
+          "learning_rate_init": 0.001,
+          "batch_size": 256,
+          "max_iter": 50,
+          "early_stopping": false,
+          "random_state": 42,
+          "tol": 0.0001,
+          "n_iter_no_change": 20
+        },
+        "representation": "primary"
+      },
+      "phase": "validation",
+      "status": "complete",
+      "freeze_sha256": null,
+      "context": {
+        "source_sha256": "00c86ea5009c749e2f9caa21c30c365bf9a6f50d3eeda8221116b4e11d6d88ea",
+        "versions": {
+          "numpy": "2.5.4",
+          "pandas": "2.3.3",
+          "scipy": "1.18.1",
+          "scikit-learn": "1.9.1",
+          "xgboost": "3.4.1",
+          "matplotlib": "3.11.2"
+        },
+        "python": "3.13.0"
+      },
+      "final_source_sha256": "bba3b1ca02c6c88aff93aaeb9cee5fc756adc92b271376627dec80ff4ffa4ace",
+      "training_years": [
+        2024
+      ],
+      "evaluation_year": 2025,
+      "training_rows": 20581,
+      "evaluation_rows": 25706,
+      "matrix_axes": {
+        "rows": "actual",
+        "columns": "predicted",
+        "labels": [
+          0,
+          1
+        ]
+      },
+      "threshold": "estimator predict default",
+      "sampling": null,
+      "fit_seconds": 0.7999648340046406,
+      "training_predict_seconds": 0.011617541080340743,
+      "training": {
+        "accuracy": 0.836791215198484,
+        "failure_precision": 0.8069341781063006,
+        "failure_recall": 0.6696363370819337,
+        "failure_f1": 0.7319019873892569,
+        "confusion_matrix": [
+          [
+            4585,
+            2262
+          ],
+          [
+            1097,
+            12637
+          ]
+        ],
+        "classification_error_rate": 0.16320878480151602,
+        "missed_failures": 2262,
+        "n": 20581
+      },
+      "evaluation_predict_seconds": 0.019946916960179806,
+      "validation": {
+        "accuracy": 0.8114447988796389,
+        "failure_precision": 0.7295081967213115,
+        "failure_recall": 0.5744961138189962,
+        "failure_f1": 0.6427887095585526,
+        "confusion_matrix": [
+          [
+            4361,
+            3230
+          ],
+          [
+            1617,
+            16498
+          ]
+        ],
+        "classification_error_rate": 0.18855520112036106,
+        "missed_failures": 3230,
+        "n": 25706
+      },
+      "warnings": [
+        {
+          "category": "ConvergenceWarning",
+          "message": "Stochastic Optimizer: Maximum iterations (50) reached and the optimization hasn't converged yet."
+        }
+      ],
+      "convergence_warning": true,
+      "exact_estimator_parameters": {
+        "activation": "relu",
+        "alpha": 0.0001,
+        "batch_size": 256,
+        "beta_1": 0.9,
+        "beta_2": 0.999,
+        "early_stopping": false,
+        "epsilon": 1e-08,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate": "constant",
+        "learning_rate_init": 0.001,
+        "max_fun": 15000,
+        "max_iter": 50,
+        "momentum": 0.9,
+        "n_iter_no_change": 20,
+        "nesterovs_momentum": true,
+        "power_t": 0.5,
+        "random_state": 42,
+        "shuffle": true,
+        "solver": "adam",
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": false,
+        "warm_start": false
+      },
+      "encoded_columns": 224,
+      "encoder_category_counts": [
+        12,
+        15,
+        25,
+        160,
+        7
+      ],
+      "preprocessing_fit_rows": 20581,
+      "numeric_imputer_statistics": [
+        3321.92805,
+        30.0,
+        6.0,
+        17.0,
+        21.455405092592592
+      ],
+      "n_iter_": 50,
+      "loss_curve_": [
+        0.6337765081353123,
+        0.5108842203304943,
+        0.47807410097374337,
+        0.46225374907614925,
+        0.4539720559578759,
+        0.44899770338464523,
+        0.4454048661298079,
+        0.4429278932231433,
+        0.44016543406399083,
+        0.4378875247085265,
+        0.43560520888913823,
+        0.43370855555248056,
+        0.43163435154456553,
+        0.42962739800942645,
+        0.42762229799292023,
+        0.42581991438908157,
+        0.42371849083872826,
+        0.42171077929259776,
+        0.420165122362,
+        0.41831273183909595,
+        0.4163316065966508,
+        0.41478572394033025,
+        0.41288951151533676,
+        0.41155622469794706,
+        0.40960032317885153,
+        0.40802800577576337,
+        0.40628973122860756,
+        0.40476043968235575,
+        0.40341217992246936,
+        0.4015485707935851,
+        0.40051180133181646,
+        0.39885891752730673,
+        0.3976796606722467,
+        0.3964159256708572,
+        0.3950023951408956,
+        0.39354066001816945,
+        0.3921863595555478,
+        0.3905390826886953,
+        0.3891059583340402,
+        0.3883995298361072,
+        0.38691122081660206,
+        0.3856551480366387,
+        0.38497634418793614,
+        0.3831244185051593,
+        0.3821886610487901,
+        0.3809039223888087,
+        0.37996596193070536,
+        0.3787290118938313,
+        0.3777579838068789,
+        0.37649520483599086
+      ],
+      "loss_": 0.37649520483599086
+    }
+  },
+  "no_post_benchmark_tuning": true
+}

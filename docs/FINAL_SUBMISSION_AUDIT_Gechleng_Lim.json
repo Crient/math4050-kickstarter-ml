@@ -1,0 +1,106 @@
+{
+  "verdict": "Ready for publication approval; no scientific/document blocker found. Confirm actual Brightspace fields before upload.",
+  "input_zip": "MATH4050_Final_Submission_Gechleng_Lim_Polished.zip",
+  "input_zip_sha256": "46c26cb8676ea1d5a6bbe59f7fecc5ccf0590fa18c2ea5daddfda093f6f45224",
+  "incoming_manifest_hashes_verified": 199,
+  "backup": ".cache/notebook_backups/integration-20261207T173003Z",
+  "preexisting_files_modified": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md"
+  ],
+  "integrated": [
+    "reports/MATH4050_Final_Report_Gechleng_Lim.pdf",
+    "code/MATH4050_Kickstarter_Gechleng_Lim.ipynb",
+    "docs/SUBMISSION_REVIEW_Gechleng_Lim.txt"
+  ],
+  "notebook_adjustments": "Three status/navigation markdown passages only, replacing obsolete pending/resume wording; submitted academic interpretations retained",
+  "completed_interpretation_cell_indices": [
+    21,
+    24,
+    27,
+    37,
+    45,
+    53,
+    61,
+    69,
+    77,
+    85,
+    93,
+    101,
+    109,
+    117,
+    128
+  ],
+  "student_cells": 130,
+  "student_outputs": 88,
+  "all_cell_ASTs_counts_outputs_match_computational_notebook": true,
+  "report": {
+    "sha256": "f9353890661ae364af16dfefbc3d70fca79019a6878bc494ea61208fa7c79025",
+    "pages": 17,
+    "analysis_pages": 7,
+    "appendix_pages": 10,
+    "A4": true,
+    "all_pages_rendered_and_layout_reviewed": true,
+    "fonts": "Embedded Liberation Serif/Serif Bold and Liberation Mono; consistent serif/monospace academic layout",
+    "primary_and_additional_metric_tables_checked": true,
+    "all_17_report_matrices_match_records": true,
+    "appendix_actual_scientific_sources_match": true,
+    "PDF_unchanged": true
+  },
+  "protected_scientific_file_hashes_unchanged": 166,
+  "dataset_sha256": {
+    "data/kickstarter_cleaned_2024_2026.csv": "b6c852abfce2d0dced78816e348edc59b3b919485f0401e123d7764a77fb3e2e",
+    "data/math4050_campaign_features.csv": "fc088e33ef63eee76a240b8b26d2545941e06942729e93dad31a889149565f4e"
+  },
+  "frozen_models": 17,
+  "final_confusion_matrices_recomputed": 34,
+  "freeze_sha256": "46ab62b1b6f8a650cffa1757a40fe647a858c65d8adfb0e41cbebc10474bac1d",
+  "freeze_chronology": "verified before all benchmark workers",
+  "tests": {
+    "passed": 19,
+    "failed": 0,
+    "fitting_and_prediction_guards_active": true,
+    "pip_check": "passed",
+    "notebook_schema_and_AST": "passed",
+    "git_diff_check": "passed",
+    "omitted_inherited_suite": "test_project.py fits a tree; verify_project.py writes metadata; not run"
+  },
+  "requirements": {
+    "at_least_five_specified_techniques": "PASS: seven listed techniques, eight classifiers plus PCA",
+    "dataset_source_citations": "PASS: PDF references [1] Web Robots and [2] DATA3125; sources.json archive metadata",
+    "response_variable": "PASS: reaching funding goal success=1/failure=0",
+    "flexibility_and_hyperparameter_experiments": "PASS: all selected techniques have bounded grid/component/duration comparisons",
+    "bias_variance_over_underfitting": "PASS: report section VII and model discussions; no formal decomposition claimed",
+    "null_model_classification_errors_confusion_matrices": "PASS: report tables V-VII, all 17 frozen records, all train/validation evidence",
+    "meaningful_interpretation": "PASS: completed named notebook discussions and 7-page report analysis",
+    "written_report": "PASS: approved PDF unchanged; 17 A4 pages",
+    "scientific_code_appendix": "PASS: 10 pages of actual source; validation/final executor listings match source after removing print whitespace",
+    "commented_python_notebook_and_student_name": "PASS: named report/notebook, author comment, all 88 outputs preserved",
+    "course_instruction_original_pdf": "Directly inspected original one-page math4050-CourseProject-Fa26.pdf in Downloads; archived locally only. All listed requirements checked; no page limit or font mandate.",
+    "brightspace_fields": "Not accessible/verified in this audit; PDF and named notebook are known deliverables; supporting ZIP only if permitted",
+    "linear_regression_equation": "Not applicable: Linear Regression was not used; Logistic Regression mathematical form is explained."
+  },
+  "git": {
+    "local_branch": "main",
+    "local_HEAD": "13040bbf14823b8f3aa7ef01d0ac90b1481e1379",
+    "live_remote_main": "4b104c8c86a07aa439007a6ac0aca84b3731b83b",
+    "remote_delta": "one documentation commit, README.md and AGENTS.md only",
+    "history_unchanged": true,
+    "publication_path": "after approval, base isolated checkout on remote head and overlay reviewed publication set; do not force push or overwrite workspace"
+  },
+  "proposed_publication_file_count": 180,
+  "publication_files": "docs/PUBLICATION_FILES_Gechleng_Lim.txt",
+  "proposed_commit": "docs/PROPOSED_COMMIT_Gechleng_Lim.txt",
+  "deliverables": [
+    "reports/MATH4050_Final_Report_Gechleng_Lim.pdf",
+    "code/MATH4050_Kickstarter_Gechleng_Lim.ipynb"
+  ],
+  "remaining_issues": [
+    "Confirm Brightspace accepted upload fields and whether supporting ZIP is permitted",
+    "Await explicit commit/push/submission approval"
+  ],
+  "scientific_changes_or_new_computation": false,
+  "commit_push_submission_performed": false,
+  "course_instruction_sha256": "faf20ae46bff758d2ab7c5e14c40403423974f5bde8b4d6073e213619475b614"
+}
