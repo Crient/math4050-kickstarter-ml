@@ -1,5 +1,4 @@
 .gitignore
-AGENTS.md
 PUBLICATION_MANIFEST_SHA256.json
 README.md
 code/01_data_prep.ipynb

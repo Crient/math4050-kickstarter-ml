@@ -44,6 +44,20 @@ def verify(publication_manifest=False):
     checked=0
     if publication_manifest:
         manifest=json.loads((ROOT/'PUBLICATION_MANIFEST_SHA256.json').read_text())
+        # Local instructions may exist on disk, but never in publication metadata/index.
+        publication_files=(ROOT/'docs/PUBLICATION_FILES_Gechleng_Lim.txt').read_text().splitlines()
+        if len(publication_files)!=len(set(publication_files)):
+            raise ValueError('Duplicate publication paths')
+        expected=set(manifest)|{'PUBLICATION_MANIFEST_SHA256.json'}
+        if set(publication_files)!=expected:
+            raise ValueError('Publication file list and manifest differ')
+        if any(re.search(r'(^|/)agents?\.md$', path, re.I) for path in expected):
+            raise ValueError('Internal agent configuration must not be published')
+        if (ROOT/'.git').exists():
+            import subprocess
+            tracked=subprocess.check_output(['git','-C',str(ROOT),'ls-files','-z']).decode().split('\0')
+            if any(re.search(r'(^|/)agents?\.md$', path, re.I) for path in tracked if path):
+                raise ValueError('Internal agent configuration is tracked/staged')
         for path,h in manifest.items():
             if sha(ROOT/path)!=h:raise ValueError('Publication hash mismatch '+path)
             checked+=1
